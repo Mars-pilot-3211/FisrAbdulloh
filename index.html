@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blocky Obby — Roblox-Style 3D Parkour</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="hud">
+    <div class="hud-pill">
+      <span class="label">STAGE</span>
+      <span id="stage-val" class="value">1 / 5</span>
+    </div>
+    <div class="hud-pill">
+      <span class="label">COINS</span>
+      <span id="coins-val" class="value">0 / 12</span>
+    </div>
+    <div class="hud-pill">
+      <span class="label">TIME</span>
+      <span id="time-val" class="value">00:00</span>
+    </div>
+  </div>
+
+  <div id="toast" class="hidden">Checkpoint Reached!</div>
+
+  <div id="controls-hint">
+    <b>WASD / Arrows</b> Move &nbsp;|&nbsp;
+    <b>Space</b> Jump &nbsp;|&nbsp;
+    <b>Shift</b> Sprint &nbsp;|&nbsp;
+    <b>Drag Mouse</b> Rotate Camera &nbsp;|&nbsp;
+    <b>R</b> Respawn
+  </div>
+
+  <div id="win-modal" class="hidden">
+    <div class="modal-card">
+      <h1>OBBY COMPLETE!</h1>
+      <p id="win-stats">Time: 00:00 | Coins: 0 / 12</p>
+      <button id="play-again-btn">Play Again</button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
